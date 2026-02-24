@@ -1,0 +1,1 @@
+Place offline test images here. main.py will analyze webcam by default.
